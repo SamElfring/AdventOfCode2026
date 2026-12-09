@@ -3,7 +3,8 @@
     "module": "scripts/main.ts",
     "type": "module",
     "scripts": {
-        "solve": "bun --watch ./scripts/solve.ts"
+        "solve": "bun ./scripts/solve.ts",
+        "dev": "bun --watch ./scripts/solve.ts"
     },
     "devDependencies": {
         "@types/bun": "latest",

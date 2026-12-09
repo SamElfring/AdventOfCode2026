@@ -1,9 +1,9 @@
 /** @type {import("prettier").Config} */
 const config = {
     semi: true,
-    arrowParens: 'avoid',
+    arrowParens: 'always',
     trailingComma: 'none',
-    singleQuote: true,
+    singleQuote: false,
     endOfLine: 'lf',
     bracketSpacing: true,
     printWidth: 80,
